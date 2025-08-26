@@ -1,0 +1,76 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body{
+  background-color: #3296aa;
+  color: white;
+}
+
+.main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+    height: 100vh;
+}
+
+.container{
+  height: 500px;
+  width: 400px;
+  background-color:  #4040a1;
+  border-radius: 5px;
+}
+
+form{
+  display: flex;
+  gap: 20px;
+  margin-left: 50px;
+  margin-top: 20px;
+}
+
+input{
+  height: 40px;
+  width: 200px;
+  border-radius: 60px;
+  border: none;
+  padding: 10px;
+}
+
+form img{
+  /* background-color: white; */
+  border-radius: 50%;
+  height: 40px;
+  /* padding: 20px; */
+}
+
+.sun-img{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 20px;
+}
+.sun-img img{
+    height: 100px;
+    
+}
+
+.sun-img h1{
+  color: white;
+}
+
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+  margin: 40px 0px 40px 20px;
+}
+
+.humidity, .wind-speed{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
